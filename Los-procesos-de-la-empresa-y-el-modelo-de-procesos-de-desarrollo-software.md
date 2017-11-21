@@ -1,4 +1,6 @@
-Todo: Explicar las siguientes metodologías en el lenguaje burocrático según estandares etc:
+
+Squanch Developent Media usa como modelo de referencia de procesos el estándar ISO12207.
+
 
 * El uso de git y github como scm
 * El uso del PUD como metodología del ciclo de vida del proceso
@@ -8,4 +10,17 @@ Todo: Explicar las siguientes metodologías en el lenguaje burocrático según e
 * Estándares de diseño: Principios TOOP, modularización...
 * Estándares de codificación: Principios, arquitectura, configuración, convenios de nomenclatura (a nivel de proyecto y a nivel de código), aspectos físicos (fin de línea, tabs/espacios).
 
-[Traducción y selección de procesos ISO 12207](https://drive.google.com/open?id=0B_GDvtwF67y3YTZ5XzdYUlpwblU)
+Metodología ?ciclo de vida?
+
+
+Proceso de suminitro
+Proceso de modelo de ciclo de vida
+Proceso de gestion de la configuracion software
+Definicion de requisitos
+Analisis de requisitos
+Planificacion del proyecto
+Calidad software
+Evalucacion y control del proyecto
+Proceso de medicion
+Proceso de implementacion del software
+
