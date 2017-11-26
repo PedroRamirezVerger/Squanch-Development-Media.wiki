@@ -14,5 +14,17 @@ Los proyectos son asignados a divisiones del departamento de desarrollo.
 ### Gestión del ciclo de vida
 Dependiendo de las propiedades del proyecto se elige un ciclo de vida dependidendo de nuestra experiencia en el campo. Normalmente trabajamos con una estructura de proyecto lineal y el Proceso Unificado de Desarrollo para la parte software.
 
+## Procesos de Proyecto
+### Gestión de la configuración
+### Gestión de la información
+
+## Procesos Específicos de Software
+### Implementación
+### Análisis de requisitos
+### Diseño de la arquitectura
+### Diseño detallado
+### Construcción
+### Gestión de la configuración
+### Gestión de documentación
 
 
