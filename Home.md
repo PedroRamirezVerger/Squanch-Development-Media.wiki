@@ -1,1 +1,1 @@
-Welcome to the Squanch-Development-Media wiki!
+# Wiki de Squanch Development Media
