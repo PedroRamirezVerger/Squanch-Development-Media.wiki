@@ -1,0 +1,1 @@
+[Diagrama de casos de uso](https://groups.google.com/forum/#!topic/squanchdevelopmentmedia/k-ISfaqnG2M)
