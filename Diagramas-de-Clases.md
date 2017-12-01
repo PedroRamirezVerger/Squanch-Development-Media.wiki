@@ -1,0 +1,1 @@
+[Diagramas de Clases](https://groups.google.com/forum/#!topic/squanchdevelopmentmedia/OBxvZ3JHUlw)
