@@ -1,0 +1,1 @@
+[Diagramas de secuencia](https://drive.google.com/drive/folders/1YS6D8Fuuv-5dMP4xenE1Zv59SiPre85Q)
